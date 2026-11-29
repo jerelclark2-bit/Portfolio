@@ -2,14 +2,14 @@
 
 Personal website for **Jerel Clark**.
 
-### [View the live portfolio ↗](https://portfolio-sigma-black-m1gjm8c44a.vercel.app/)
+### [Visit the live site ↗](https://jerelclark2-bit.github.io/)
 
-Explore my background, interests, and selected work.
+Explore my background, current work, and selected projects.
 
 ---
 
-**Live site:** https://portfolio-sigma-black-m1gjm8c44a.vercel.app/
+**Live site:** https://jerelclark2-bit.github.io/
 
-**Source code:** [Portfolio site source](https://github.com/jerelclark2-bit/Code). The live site is hosted on Vercel.
+**Source code:** [jerelclark2-bit.github.io](https://github.com/jerelclark2-bit/jerelclark2-bit.github.io). The live site is hosted on GitHub Pages.
 
 [GitHub profile](https://github.com/jerelclark2-bit)
